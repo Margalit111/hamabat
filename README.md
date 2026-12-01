@@ -8,9 +8,10 @@ hamabat/
 ├── website/        האתר הציבורי (Next.js, ייצוא סטטי)                ← מוכן ומפורסם
 ├── wrangler.jsonc  הגדרת הפריסה ל-Cloudflare (מגיש את website/out)
 ├── .github/        בנייה לילית אוטומטית (GitHub Actions)
-├── admin/          מערכת ניהול: ממשק React + API ב־Worker                ← נבנתה, ראו admin/README.md
 └── docs/           תוכנית המשך ומה שנשאר לעשות
 ```
+
+מערכת הניהול של האתר נמצאת בריפו נפרד: `Margalit111/hamabat-admin`.
 
 ## הרצה מקומית
 
