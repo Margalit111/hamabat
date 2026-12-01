@@ -270,7 +270,7 @@ export function initSparks(
 
   let timer = 0;
   const fontsReady: Promise<unknown> = document.fonts?.ready ?? Promise.resolve();
-  Promise.race([fontsReady, new Promise((r) => setTimeout(r, 600))])
+  Promise.race([fontsReady, new Promise((r) => setTimeout(r, 150))])
     .then(() => requestAnimationFrame(init))
     .catch(() => {});
   timer = window.setTimeout(() => {
