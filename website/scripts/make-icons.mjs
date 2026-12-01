@@ -1,0 +1,25 @@
+// Builds favicon set from the Mabat symbol (lens + arc) taken from the hero logo paths.
+import fs from "node:fs";
+import sharp from "sharp";
+const src = fs.readFileSync("src/lib/logo-paths.ts", "utf8");
+const grab = (n) => src.match(new RegExp(n + ' = "([^"]+)"'))[1];
+const subs = (d) => d.split("Z").filter((x) => x.trim()).map((x) => x.trim() + "Z");
+const arc = subs(grab("HERO_LOGO_A")).at(-1);
+const lens = subs(grab("HERO_LOGO_B")).at(-1);
+const nums = (p) => p.replace(/[A-Za-z]/g, " ").trim().split(/[\s,]+/).map(Number);
+const all = [...nums(arc), ...nums(lens)];
+const xs = all.filter((_, i) => i % 2 === 0), ys = all.filter((_, i) => i % 2 === 1);
+const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+const w = x1 - x0, h = y1 - y0, side = Math.max(w, h) * 1.12;
+const vx = x0 - (side - w) / 2, vy = y0 - (side - h) / 2;
+const svg = (bg = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${side.toFixed(1)} ${side.toFixed(1)}">${bg}<path fill="#8A58BE" d="${lens}"/><path fill="#5E2F85" d="${arc}"/></svg>`;
+fs.writeFileSync("src/app/icon.svg", svg());
+const png = (s, bg) => sharp(Buffer.from(svg(bg)), { density: 384 }).resize(s, s).png().toBuffer();
+fs.writeFileSync("src/app/apple-icon.png", await sharp(Buffer.from(svg('<rect x="-999" y="-999" width="3000" height="3000" fill="#fff"/>')), { density: 384 }).resize(180, 180).png().toBuffer());
+const sizes = [16, 32, 48];
+const imgs = await Promise.all(sizes.map((s) => png(s)));
+const head = Buffer.alloc(6); head.writeUInt16LE(1, 2); head.writeUInt16LE(sizes.length, 4);
+let off = 6 + 16 * sizes.length; const dir = [];
+imgs.forEach((b, i) => { const e = Buffer.alloc(16); e[0] = sizes[i]; e[1] = sizes[i]; e.writeUInt16LE(1, 4); e.writeUInt16LE(32, 6); e.writeUInt32LE(b.length, 8); e.writeUInt32LE(off, 12); off += b.length; dir.push(e); });
+fs.writeFileSync("src/app/favicon.ico", Buffer.concat([head, ...dir, ...imgs]));
+console.log("icons ok", { w, h });

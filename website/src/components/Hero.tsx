@@ -59,14 +59,14 @@ export default function Hero() {
                 {SUB.map((w, i) => (
                   <span key={w}>
                     <span className="mask">
-                      <span style={{ "--d": `${(0.4 + i * 0.08).toFixed(2)}s` } as React.CSSProperties}>{w}</span>
+                      <span style={{ "--d": `${(0.15 + i * 0.06).toFixed(2)}s` } as React.CSSProperties}>{w}</span>
                     </span>{" "}
                   </span>
                 ))}
               </p>
             </div>
           </div>
-          <p className="lead fade" style={{ "--d": ".95s" } as React.CSSProperties}>
+          <p className="lead fade" style={{ "--d": ".6s" } as React.CSSProperties}>
             {SITE_DESCRIPTION}
           </p>
         </div>

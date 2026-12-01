@@ -163,8 +163,8 @@ export function initSparks(
         y0: cy + Math.sin(a) * lh * 0.62 * k,
         tx: q[0],
         ty: q[1],
-        d: Math.random() * 0.5,
-        du: 1.6 + Math.random() * 0.4,
+        d: Math.random() * 0.25,
+        du: 0.9 + Math.random() * 0.25,
         b: Math.min(NB - 1, Math.max(0, Math.round(tt * (NB - 1)))),
         s: step,
       };
@@ -270,7 +270,7 @@ export function initSparks(
 
   let timer = 0;
   const fontsReady: Promise<unknown> = document.fonts?.ready ?? Promise.resolve();
-  Promise.race([fontsReady, new Promise((r) => setTimeout(r, 1200))])
+  Promise.race([fontsReady, new Promise((r) => setTimeout(r, 600))])
     .then(() => requestAnimationFrame(init))
     .catch(() => {});
   timer = window.setTimeout(() => {
