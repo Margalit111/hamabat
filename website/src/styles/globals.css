@@ -350,8 +350,10 @@ footer{background:linear-gradient(180deg,transparent,rgba(250,241,250,.95) 60%)}
 header.top{animation:hdr .9s .05s var(--ease) both}
 @keyframes hdr{from{transform:translateY(-100%);opacity:0}}
 /* "ללא עלות" pops */
-.free{position:relative;overflow:hidden;animation:freepop 3.6s ease-in-out infinite}
-.free::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-130%);animation:shine 3.6s ease-in-out infinite}
+.free{position:relative;overflow:hidden}
+.in .free{animation:freepop 1.6s ease-in-out .5s 1 both}
+.free::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-130%)}
+.in .free::after{animation:shine 1.6s ease-in-out .5s 1 both}
 @keyframes freepop{0%,55%,100%{transform:rotate(-2.5deg) scale(1);box-shadow:0 0 0 0 rgba(145,96,196,.0)}62%{transform:rotate(1.5deg) scale(1.12);box-shadow:0 0 0 10px rgba(145,96,196,.18)}72%{transform:rotate(-4deg) scale(1.05)}82%{transform:rotate(-2.5deg) scale(1.02);box-shadow:0 0 0 18px rgba(145,96,196,0)}}
 /* ===== round 10: sparks ===== */
 .sparks{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -402,7 +404,7 @@ a.card{text-decoration:none;color:inherit}
 .has-ad{grid-template-columns:1fr auto;align-items:center;gap:clamp(24px,4vw,64px)}
 .has-ad .c-title{font-size:clamp(36px,min(5.2vw,7.5vh),80px)}
 .c-poster{display:grid;justify-items:center;gap:8px}
-.c-poster .adimg{max-height:calc(var(--vh) - 150px);min-height:0}
+.c-poster .adimg{max-height:calc(var(--vh) - 96px);min-height:0}
 @media(max-width:1000px){.has-ad{display:flex;flex-direction:column;align-items:stretch;gap:14px}.has-ad .c-text{display:contents}.has-ad .c-head{order:1}.has-ad .c-poster{order:2}.has-ad .c-rest{order:3}.has-ad .c-title{font-size:clamp(32px,9vw,56px)}.c-poster .adimg{max-height:none;width:100%}.c-poster{justify-items:stretch}}
 
 /* ===== added in the Next.js port ===== */
@@ -473,5 +475,5 @@ footer .flogo{width:58px;height:auto}
 @media(max-width:700px){footer{padding-block:10px 12px}footer .wrap{gap:4px;padding-left:max(92px,env(safe-area-inset-left,0px))}.f-brand span{display:none}.f-side{gap:6px 18px}}
 
 /* course poster: exact box reserved up front (no layout shift), served as WebP */
-.c-poster .adimg{height:calc(var(--vh) - 150px);width:auto;aspect-ratio:var(--ar,2 / 3);max-width:100%;object-fit:contain}
+.c-poster .adimg{height:calc(var(--vh) - 96px);width:auto;aspect-ratio:var(--ar,2 / 3);max-width:100%;object-fit:contain}
 @media(max-width:1000px){.c-poster .adimg{height:auto;width:100%}}

@@ -18,7 +18,7 @@ function Poster({ ad }: { ad: NonNullable<NonNullable<Course["page"]>["ad"]> }) 
   const img = webpSet(ad.image, POSTER_WIDTHS);
   return (
     <>
-      <a className="adlink" href={`/${ad.image}`} target="_blank" rel="noopener" aria-label="הגדלת הפרסומת">
+      <a className="adlink" href={`/${ad.image}`} target="_blank" rel="noopener" aria-label="הגדלת התמונה">
         {/* The poster is the main content above the fold: load it right away (it is the LCP element)
             and reserve its exact box up front (aspect ratio) so nothing jumps when it arrives. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -26,7 +26,7 @@ function Poster({ ad }: { ad: NonNullable<NonNullable<Course["page"]>["ad"]> }) 
           className="adimg"
           src={img.src}
           srcSet={img.srcSet}
-          sizes="(max-width: 1000px) 92vw, 520px"
+          sizes="(max-width: 1000px) 92vw, 640px"
           alt={ad.alt ?? ""}
           width={ad.width}
           height={ad.height}
@@ -35,7 +35,7 @@ function Poster({ ad }: { ad: NonNullable<NonNullable<Course["page"]>["ad"]> }) 
           decoding="async"
         />
       </a>
-      <small className="adcap">לחצי על הפרסומת להגדלה</small>
+      <small className="adcap">לחצי על התמונה להגדלה</small>
     </>
   );
 }
