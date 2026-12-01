@@ -49,6 +49,8 @@ export interface ImageRef {
 }
 
 export interface CoursePage {
+  /** Content cards shown right under the top of the page. */
+  blocks?: CourseBlock[];
   eyebrow?: string;
   heroTitle?: string;
   lead?: string;
@@ -79,6 +81,17 @@ export interface Course {
   /** ISO date (YYYY-MM-DD). The course disappears from the site the day after. */
   hideAfter?: string;
   page?: CoursePage;
+}
+
+/** A free-form content card on a course page (goal, audience, topics, certificate...). */
+export interface CourseBlock {
+  title: string;
+  /** "teal" (default) or "pink" background tint. */
+  tone?: "teal" | "pink";
+  intro?: string;
+  paragraphs?: string[];
+  itemsTitle?: string;
+  items?: string[];
 }
 
 export interface SiteContent {

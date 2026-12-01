@@ -118,6 +118,34 @@ export default function CourseView({ course: c }: { course: Course }) {
         </div>
       </section>
 
+      {p.blocks && p.blocks.length > 0 && (
+        <section className="sec cblocks">
+          <div className="page">
+            <div className="wrap">
+              {p.blocks.map((b, i) => (
+                <article className={`cblock rv ${b.tone === "pink" ? "pink" : "teal"}`} key={b.title} style={vars({ "--d": `${(i * 0.06).toFixed(2)}s` })}>
+                  <h2>{b.title}</h2>
+                  {b.intro && <p className="cb-intro">{b.intro}</p>}
+                  {b.paragraphs?.map((x) => (
+                    <p key={x}>{x}</p>
+                  ))}
+                  {b.items && b.items.length > 0 && (
+                    <>
+                      {b.itemsTitle && <h3>{b.itemsTitle}</h3>}
+                      <ul className="cb-list">
+                        {b.items.map((x) => (
+                          <li key={x}>{x}</li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {p.features && p.features.length > 0 && (
         <section className="sec">
           <div className="page">

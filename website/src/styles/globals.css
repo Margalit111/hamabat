@@ -477,3 +477,15 @@ footer .flogo{width:58px;height:auto}
 /* course poster: exact box reserved up front (no layout shift), served as WebP */
 .c-poster .adimg{height:calc(var(--vh) - 96px);width:auto;aspect-ratio:var(--ar,2 / 3);max-width:100%;object-fit:contain}
 @media(max-width:1000px){.c-poster .adimg{height:auto;width:100%}}
+
+/* course content cards */
+.cblocks{padding-block:40px 20px}.cblocks .wrap{display:grid;gap:22px;max-width:960px}
+.cblock{border-radius:28px;padding:clamp(22px,4vw,44px);color:var(--ink)}
+.cblock.teal{background:#E6F4F1}.cblock.pink{background:#FDE9EC}
+.cblock h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:12px;padding-bottom:14px;position:relative}
+.cblock h2::after{content:"";position:absolute;inset-inline-start:0;bottom:0;width:56px;height:3px;border-radius:3px;background:var(--purple)}
+.cblock h3{font-size:19px;margin:20px 0 6px}
+.cblock p{font-size:18px;line-height:1.85;margin-top:12px}.cblock .cb-intro{margin-top:16px}
+.cb-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.cb-list li{position:relative;padding-inline-start:30px;font-size:18px;line-height:1.6}
+.cb-list li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:11px;height:6px;border-inline-start:2px solid var(--purple);border-bottom:2px solid var(--purple);transform:rotate(-45deg)}
