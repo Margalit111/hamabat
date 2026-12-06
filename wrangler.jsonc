@@ -7,5 +7,7 @@
     "not_found_handling": "404-page"
   },
   // Required by `wrangler preview` (the build of non-production branches such as "draft")
-  "previews": {}
+  "previews": {},
+  // Gives every Preview (e.g. "draft") its own workers.dev address: https://<preview>-hamabat.<subdomain>.workers.dev
+  "preview_urls": true
 }
