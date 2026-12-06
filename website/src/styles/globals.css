@@ -481,11 +481,11 @@ footer .flogo{width:58px;height:auto}
 /* course content cards */
 .cblocks{padding-block:40px 20px}.cblocks .wrap{display:grid;gap:22px;max-width:960px}
 .cblock{border-radius:28px;padding:clamp(22px,4vw,44px);color:var(--ink)}
-.cblock{border:1px solid var(--line);box-shadow:var(--shadow)}.cblock.teal{background:linear-gradient(135deg,var(--teal-tint),#fff 85%);border-color:var(--teal-mid)}.cblock.pink{background:linear-gradient(135deg,var(--tint2),var(--tint) 55%,#fff);border-color:var(--lilac)}.cblock.teal h2::after,.cblock.teal .cb-list li::before{border-color:var(--teal-d)}.cblock.teal h2::after{background:var(--teal-d)}
-.cblock h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:12px;padding-bottom:14px;position:relative}
+.cblock{border:1px solid var(--line);box-shadow:var(--shadow)}.cblock.teal{background:linear-gradient(135deg,#BFEDE9,#DFF6F5 60%,#F2FCFB);border:1.5px solid var(--teal)}.cblock.pink{background:linear-gradient(135deg,#E6C8F2,#F1DDF2 60%,#FAF1FA);border:1.5px solid var(--lilac)}.cblock.teal h2::after,.cblock.teal .cb-list li::before{border-color:var(--teal-d)}.cblock.teal h2::after{background:var(--teal-d)}
+.cblock h2{font-size:clamp(28px,3.8vw,38px);font-weight:800;margin-bottom:12px;padding-bottom:14px;position:relative}
 .cblock h2::after{content:"";position:absolute;inset-inline-start:0;bottom:0;width:56px;height:3px;border-radius:3px;background:var(--purple)}
-.cblock h3{font-size:19px;margin:20px 0 6px}
-.cblock p{font-size:18px;line-height:1.85;margin-top:12px}.cblock .cb-intro{margin-top:16px}
+.cblock h3{font-size:clamp(20px,2.3vw,23px);font-weight:700;margin:20px 0 6px}
+.cblock p{font-size:clamp(19px,2.2vw,22px);font-weight:500;line-height:1.8;margin-top:12px}.cblock .cb-intro{margin-top:16px}
 .cb-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
-.cb-list li{position:relative;padding-inline-start:30px;font-size:18px;line-height:1.6}
-.cb-list li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:11px;height:6px;border-inline-start:2px solid var(--purple);border-bottom:2px solid var(--purple);transform:rotate(-45deg)}
+.cb-list li{position:relative;padding-inline-start:32px;font-size:clamp(19px,2.2vw,22px);font-weight:500;line-height:1.6}
+.cb-list li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:12px;height:7px;border-inline-start:3px solid var(--purple);border-bottom:3px solid var(--purple);transform:rotate(-45deg)}
