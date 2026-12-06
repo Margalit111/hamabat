@@ -3,7 +3,7 @@ import { getContact } from "@/lib/content";
 import { formatDateHe } from "@/lib/dates";
 import { telHref, waHref } from "@/lib/format";
 import { LOGO_WIDTHS, POSTER_WIDTHS, webpSet } from "@/lib/images";
-import type { Course } from "@/lib/types";
+import type { Course, ImageRef } from "@/lib/types";
 import { Arrow, FeatureGlyph } from "./icons";
 
 const GROUP_BACK = {
@@ -12,6 +12,22 @@ const GROUP_BACK = {
 } as const;
 
 const SOON = "יעודכן בקרוב";
+
+/** **text** inside a content string is shown in bold. */
+function Rich({ text }: { text: string }) {
+  return (
+    <>
+      {text.split("**").map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}
+    </>
+  );
+}
+
+function Figure({ img, className }: { img: ImageRef; className?: string }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img className={className} src={`/${img.image}`} alt={img.alt ?? ""} width={img.width} height={img.height} loading="lazy" decoding="async" />
+  );
+}
 const vars = (o: Record<string, string>) => o as React.CSSProperties;
 
 function Poster({ ad }: { ad: NonNullable<NonNullable<Course["page"]>["ad"]> }) {
@@ -121,28 +137,49 @@ export default function CourseView({ course: c }: { course: Course }) {
         </div>
       </section>
 
+      {p.intro && (p.intro.image?.image || p.intro.caption || p.intro.paragraphs?.length) && (
+        <section className="sec c-intro">
+          <div className="wrap">
+            <figure className="ci-fig rv">
+              {p.intro.image?.image && <Figure img={p.intro.image} className="ci-img" />}
+              {p.intro.caption && <figcaption>{p.intro.caption}</figcaption>}
+            </figure>
+            {p.intro.paragraphs && p.intro.paragraphs.length > 0 && (
+              <div className="ci-text rv">
+                {p.intro.paragraphs.map((x) => (
+                  <p key={x}>{x}</p>
+                ))}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
       {p.blocks && p.blocks.length > 0 && (
         <section className="sec cblocks" id="course-info">
           <div className="page">
             <div className="wrap">
               {p.blocks.map((b, i) => (
-                <article className={`cblock rv ${b.tone === "pink" ? "pink" : "teal"}`} key={b.title} style={vars({ "--d": `${(i * 0.06).toFixed(2)}s` })}>
-                  <h2>{b.title}</h2>
-                  {b.intro && <p className="cb-intro">{b.intro}</p>}
-                  {b.paragraphs?.map((x) => (
-                    <p key={x}>{x}</p>
-                  ))}
-                  {b.items && b.items.length > 0 && (
-                    <>
-                      {b.itemsTitle && <h3>{b.itemsTitle}</h3>}
-                      <ul className="cb-list">
-                        {b.items.map((x) => (
-                          <li key={x}>{x}</li>
-                        ))}
-                      </ul>
-                    </>
-                  )}
-                </article>
+                <div className="cblock-wrap" key={b.title}>
+                  <article className={`cblock rv ${b.tone === "pink" ? "pink" : "teal"}`} style={vars({ "--d": `${(i * 0.06).toFixed(2)}s` })}>
+                    <h2>{b.title}</h2>
+                    {b.intro && <p className="cb-intro"><Rich text={b.intro} /></p>}
+                    {b.paragraphs?.map((x) => (
+                      <p key={x}><Rich text={x} /></p>
+                    ))}
+                    {b.items && b.items.length > 0 && (
+                      <>
+                        {b.itemsTitle && <h3>{b.itemsTitle}</h3>}
+                        <ul className="cb-list">
+                          {b.items.map((x) => (
+                            <li key={x}><Rich text={x} /></li>
+                          ))}
+                        </ul>
+                      </>
+                    )}
+                  </article>
+                  {b.image?.image && <Figure img={b.image} className="cb-img rv" />}
+                </div>
               ))}
             </div>
           </div>

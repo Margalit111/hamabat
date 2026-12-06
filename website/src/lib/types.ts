@@ -48,9 +48,17 @@ export interface ImageRef {
   height?: number;
 }
 
+/** A photo with a caption and a few paragraphs, shown right under the buttons at the top of a course page. */
+export interface CourseIntro {
+  image?: ImageRef;
+  caption?: string;
+  paragraphs?: string[];
+}
+
 export interface CoursePage {
   /** Content cards shown right under the top of the page. */
   blocks?: CourseBlock[];
+  intro?: CourseIntro;
   eyebrow?: string;
   heroTitle?: string;
   lead?: string;
@@ -92,6 +100,8 @@ export interface CourseBlock {
   paragraphs?: string[];
   itemsTitle?: string;
   items?: string[];
+  /** A picture shown right under the card (e.g. a sample certificate). */
+  image?: ImageRef;
 }
 
 export interface SiteContent {
