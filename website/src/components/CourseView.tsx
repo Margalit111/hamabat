@@ -65,8 +65,8 @@ export default function CourseView({ course: c }: { course: Course }) {
   const hasBlocks = !!p.blocks && p.blocks.length > 0;
   // With an intro section, the 'course details' button sits right under it instead of in the hero
   const detailsUnderIntro = hasBlocks && !!p.intro;
-  // an empty string in the content hides the line; undefined falls back to the default text
-  const detailsLead = p.detailsLead ?? "פרטי הקורס המלאים יתעדכנו כאן. עד אז אפשר לפנות אלינו ולקבל את כל הפרטים.";
+  // optional line under the "details & registration" heading (shown only when the content has one)
+  const detailsLead = p.detailsLead;
   // pages with more content below the top screen get a gentle 'scroll' cue
   const cueHref = p.intro ? "#course-intro" : hasBlocks ? "#course-info" : null;
 
