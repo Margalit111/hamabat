@@ -46,6 +46,7 @@ export default function CourseView({ course: c }: { course: Course }) {
   const back = GROUP_BACK[c.group];
   const d = p.details ?? {};
   const hasAd = !!p.ad?.image;
+  const hasBlocks = !!p.blocks && p.blocks.length > 0;
 
   return (
     <main id="v-course">
@@ -85,18 +86,20 @@ export default function CourseView({ course: c }: { course: Course }) {
               <div className="c-rest">
                 <p className="c-lead">{p.lead || c.summary}</p>
                 <div className="cta">
-                  {p.registerPhone ? (
-                    <a className="btn" data-mag href={telHref(p.registerPhone)}>
-                      להרשמה: {p.registerPhone}
-                    </a>
+                  {hasBlocks ? (
+                    <>
+                      <a className="btn teal" data-mag href="#course-info">
+                        לפרטי הקורס
+                      </a>
+                      <a className="btn" data-mag href="#course-details">
+                        להרשמה
+                      </a>
+                    </>
                   ) : (
-                    <a className="btn" data-mag href={waHref(ct.whatsapp)} target="_blank" rel="noopener">
-                      להרשמה בוואטסאפ
+                    <a className="btn" data-mag href="#course-details">
+                      פרטים והרשמה
                     </a>
                   )}
-                  <a className="btn teal" data-mag href="#course-details">
-                    לפרטי הקורס
-                  </a>
                 </div>
               </div>
             </div>
@@ -119,7 +122,7 @@ export default function CourseView({ course: c }: { course: Course }) {
       </section>
 
       {p.blocks && p.blocks.length > 0 && (
-        <section className="sec cblocks">
+        <section className="sec cblocks" id="course-info">
           <div className="page">
             <div className="wrap">
               {p.blocks.map((b, i) => (

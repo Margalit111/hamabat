@@ -39,7 +39,6 @@ export default function ConsultPage() {
         <div className="page" id="consult-a">
           <div className="wrap">
             <div className="head rv in">
-              <div className="eyebrow">ייעוץ עם צוות מומחיות</div>
               <h1>
                 יש לך שאלה או התלבטות? ייעוץ <span className="free">ללא עלות</span>
               </h1>

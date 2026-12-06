@@ -421,7 +421,7 @@ main{display:block}
 html.hero-seen .mask>span,html.hero-seen .hero .fade{animation:none;transform:none;opacity:1}
 
 /* consult: step A fills the whole screen; step B only shows once you scroll, a cue invites the scroll */
-#v-consult #consult-a{min-height:calc(var(--vh) - var(--hh) - 110px);align-items:flex-start;padding-top:calc(var(--wv) + 10px);padding-bottom:6px}
+#v-consult #consult-a{min-height:calc(var(--vh) - var(--hh) - 110px);align-items:flex-start;padding-top:calc(var(--wv) - 10px);padding-bottom:6px}
 #consult-a .head{margin-bottom:8px}
 #consult-a .eyebrow{margin-bottom:10px}
 #consult-a .head p{font-size:clamp(17px,calc(var(--vh)*0.022),20px);margin-top:4px}
@@ -435,7 +435,7 @@ html.hero-seen .mask>span,html.hero-seen .hero .fade{animation:none;transform:no
 .route-label::before{content:"";width:46px;height:3px;border-radius:3px;background:var(--teal-d)}
 /* consult step B: owns the last screen. Together with the footer it fills the viewport exactly,
    so at the very end of the page nothing of step A is visible; the card is a little roomier */
-#v-consult #consult-b{min-height:calc(var(--vh) - var(--hh) - var(--fh));padding-top:40px;padding-bottom:clamp(16px,3vh,40px);scroll-snap-align:start}
+#v-consult #consult-b{min-height:0;padding-top:40px;padding-bottom:clamp(20px,3.5vh,40px);scroll-snap-align:start}
 #consult-b>.wrap{display:flex;flex-direction:column;align-self:stretch}
 #consult-b .route{margin-bottom:auto}
 #consult-b .route{padding:clamp(14px,calc(var(--vh)*0.026),28px) clamp(18px,3vw,38px);gap:clamp(10px,calc(var(--vh)*0.014),16px);border-radius:30px}
@@ -492,3 +492,25 @@ footer .flogo{width:58px;height:auto}
 .cb-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
 .cb-list li{position:relative;padding-inline-start:32px;font-size:clamp(19px,2.2vw,22px);font-weight:500;line-height:1.6}
 .cb-list li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:12px;height:7px;border-inline-start:3px solid var(--purple);border-bottom:3px solid var(--purple);transform:rotate(-45deg)}
+
+/* ===== course pages with a poster (desktop only): the text block sits high, larger, and fills its column ===== */
+@media(min-width:1001px){
+  .has-ad{align-items:start}
+  .has-ad .c-text{align-self:start;padding-top:calc(var(--vh)*0.07)}
+  .has-ad .c-title{font-size:clamp(48px,min(6.6vw,10vh),108px);line-height:1.02}
+  .has-ad .c-lead{font-size:clamp(22px,calc(var(--vh)*0.034),30px);max-width:26em;margin-top:22px;line-height:1.55}
+  .has-ad .c-text .cta{margin-top:clamp(22px,calc(var(--vh)*0.045),44px)}
+  .has-ad .c-text .btn{font-size:clamp(19px,calc(var(--vh)*0.027),24px);padding:.8em 2em}
+}
+
+/* ===== footer brand: the site logo in the old wordmark colour; tidy centred stack on phones ===== */
+footer .fhome{display:inline-flex;align-items:center;text-decoration:none}
+footer .fbrand{color:var(--purple-d);height:42px;width:auto;display:block}
+@media(max-width:700px){
+  footer{padding-block:16px 96px}
+  footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:12px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+  .f-brand{justify-content:center}
+  footer .fbrand{height:46px}
+  .f-side{flex-direction:column;align-items:center;gap:10px}
+  .flinks{justify-content:center}
+}

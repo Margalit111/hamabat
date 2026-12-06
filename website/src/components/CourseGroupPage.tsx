@@ -16,7 +16,7 @@ export default function CourseGroupPage({
   eyebrow: string;
   title: string;
   highlight: string;
-  lead: string;
+  lead?: string;
 }) {
   const courses = getCourses(group);
   return (
@@ -32,7 +32,7 @@ export default function CourseGroupPage({
               <h1>
                 {title} <span className="hl">{highlight}</span>
               </h1>
-              <p>{lead}</p>
+              {lead ? <p>{lead}</p> : null}
             </div>
             <div className={`cards two${courses.length === 2 ? " wide" : ""}`}>
               {courses.map((c, i) => (

@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { INSTITUTE_URL, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
-import { InstituteLogo } from "./icons";
+import { HomeLogo, InstituteLogo } from "./icons";
 
 export default function Footer() {
   return (
     <footer>
       <div className="wrap">
         <div className="f-brand">
-          <Link href="/" className="fhome">
-            <strong>{SITE_NAME}</strong>
+          <Link href="/" className="fhome" aria-label={`${SITE_NAME} – לדף הבית`}>
+            <HomeLogo className="fbrand" label={SITE_NAME} />
           </Link>
           <span>{SITE_TAGLINE}</span>
         </div>

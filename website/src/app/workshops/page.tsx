@@ -14,7 +14,6 @@ export default function Page() {
       eyebrow="סדנאות שיקום"
       title="סדנאות לשיקום גופני"
       highlight="לפני ואחרי לידה"
-      lead="בחרי את הקורס המתאים לך."
     />
   );
 }
