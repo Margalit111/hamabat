@@ -5,5 +5,7 @@
   "assets": {
     "directory": "./website/out",
     "not_found_handling": "404-page"
-  }
+  },
+  // Required by `wrangler preview` (the build of non-production branches such as "draft")
+  "previews": {}
 }
