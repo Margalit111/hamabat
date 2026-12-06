@@ -12,7 +12,7 @@ export const SITE_URL = (
 export const NAV = [
   { href: "/", label: "דף הבית" },
   { href: "/professionals", label: "הכשרות לנשות מקצוע" },
-  { href: "/workshops", label: "סדנאות לשיקום גופני לפני ואחרי לידה" },
+  { href: "/workshops", label: "קורסים וסדנאות לפני ואחרי לידה" },
   { href: "/consult", label: "ייעוץ" },
   { href: "/contact", label: "יצירת קשר" },
 ] as const;

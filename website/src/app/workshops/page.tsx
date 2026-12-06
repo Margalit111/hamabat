@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CourseGroupPage from "@/components/CourseGroupPage";
 
 export const metadata: Metadata = {
-  title: "סדנאות לשיקום גופני לפני ואחרי לידה",
+  title: "קורסים וסדנאות לפני ואחרי לידה",
   description: "סדנאות וקורסים לשיקום גופני לנשים לפני ואחרי לידה, עם ליווי צוות המומחיות של מבט.",
   alternates: { canonical: "/workshops/" },
 };

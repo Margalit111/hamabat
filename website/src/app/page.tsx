@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const OPTIONS = [
   { href: "/professionals/", icon: "book", art: "", title: "הכשרות לנשות מקצוע", text: "קורסים והכשרות מקצועיות" },
-  { href: "/workshops/", icon: "heart", art: "teal", title: "סדנאות לשיקום גופני לפני ואחרי לידה", text: "סדנאות לנשים לפני ואחרי לידה" },
+  { href: "/workshops/", icon: "heart", art: "teal", title: "קורסים וסדנאות לפני ואחרי לידה", text: "סדנאות לנשים לפני ואחרי לידה" },
   { href: "/consult/", icon: "chat", art: "peach", title: "ייעוץ", text: "ייעוץ חינמי עם צוות מומחיות" },
   { href: "/contact/", icon: "phone", art: "teal", title: "יצירת קשר", text: "אנחנו כאן בשבילכן" },
 ] as const;
