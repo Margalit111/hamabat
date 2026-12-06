@@ -232,19 +232,12 @@ export default function CourseView({ course: c }: { course: Course }) {
                 <div><small>עלות</small><b>{d.price || SOON}</b></div>
               </div>
               <div className="acts">
-                {p.registerPhone && (
-                  <a className="btn" href={telHref(p.registerPhone)}>
-                    התקשרי: {p.registerPhone}
-                  </a>
-                )}
                 <a className="btn" href={waHref(ct.whatsapp)} target="_blank" rel="noopener">
                   וואטסאפ {ct.whatsapp}
                 </a>
-                {!p.registerPhone && (
-                  <a className="btn ghost" href={telHref(ct.phone)}>
-                    טלפון {ct.phone}
-                  </a>
-                )}
+                <a className="btn ghost" href={telHref(p.registerPhone || ct.phone)}>
+                  טלפון {p.registerPhone || ct.phone}
+                </a>
               </div>
             </div>
           </div>
