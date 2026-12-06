@@ -524,3 +524,14 @@ footer .fbrand{height:34px;width:auto;display:block}
 /* footer brand row: logo and tagline centred on the same line */
 .f-brand{display:flex;align-items:center}
 footer .fbrand{height:30px}
+
+/* footer: equal side margins (content centred between the logo and the institute pill);
+   on narrower screens keep both sides clear of the floating chat button */
+@media(min-width:701px){footer .wrap{padding-inline:96px}.f-brand span{display:none}}
+@media(min-width:1200px){.f-brand span{display:inline}}
+@media(min-width:1400px){footer .wrap{padding-inline:18px}}
+/* the footer always sits flush at the bottom of the window (also on short pages such as contact) */
+body{min-height:100svh;display:flex;flex-direction:column}
+#content{flex:1 0 auto;min-width:0}
+/* course poster (desktop): every poster is as wide as the after-birth one; its height follows its own proportions */
+@media(min-width:1001px){.c-poster .adimg{height:auto;max-height:none;width:calc((var(--vh) - 96px)*.7179);max-width:100%}}
