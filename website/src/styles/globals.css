@@ -497,7 +497,7 @@ footer .flogo{width:58px;height:auto}
 @media(min-width:1001px){
   .has-ad{align-items:start}
   .has-ad .c-text{align-self:start;padding-top:calc(var(--vh)*0.07)}
-  .has-ad .c-title{font-size:clamp(48px,min(6.6vw,10vh),108px);line-height:1.02}
+  .has-ad .c-title{font-size:clamp(44px,min(5.7vw,8.6vh),94px);line-height:1.04}
   .has-ad .c-lead{font-size:clamp(22px,calc(var(--vh)*0.034),30px);max-width:26em;margin-top:22px;line-height:1.55}
   .has-ad .c-text .cta{margin-top:clamp(22px,calc(var(--vh)*0.045),44px)}
   .has-ad .c-text .btn{font-size:clamp(19px,calc(var(--vh)*0.027),24px);padding:.8em 2em}
@@ -505,12 +505,14 @@ footer .flogo{width:58px;height:auto}
 
 /* ===== footer brand: the site logo in the old wordmark colour; tidy centred stack on phones ===== */
 footer .fhome{display:inline-flex;align-items:center;text-decoration:none}
-footer .fbrand{color:var(--purple-d);height:42px;width:auto;display:block}
+footer .fbrand{height:34px;width:auto;display:block}
 @media(max-width:700px){
-  footer{padding-block:16px 96px}
-  footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:12px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+  footer{padding-block:12px 92px}
+  footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:8px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
   .f-brand{justify-content:center}
-  footer .fbrand{height:46px}
-  .f-side{flex-direction:column;align-items:center;gap:10px}
-  .flinks{justify-content:center}
+  footer .fbrand{height:30px}
+  .f-side{flex-direction:column;align-items:center;gap:6px}
+  .flinks{justify-content:center;font-size:14px}
+  footer a.inst{font-size:14px;padding:2px 12px 2px 8px}
+  footer .flogo{width:46px}
 }
