@@ -272,11 +272,11 @@ footer a.inst{font-size:15px;gap:14px}
 .c-text .cta{margin-top:clamp(16px,calc(var(--vh)*0.03),30px);display:flex;gap:14px;flex-wrap:wrap}
 .c-art{position:relative;aspect-ratio:1;width:min(100%,clamp(260px,calc(var(--vh)*0.56),500px));margin-inline:auto;display:grid;place-items:center}
 .orb{position:relative;width:100%;height:100%;display:grid;place-items:center}
-.orb i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--purple);opacity:.0;animation:orbring 7s ease-out infinite}
-.orb i:nth-child(2){animation-delay:-1.75s;border-color:#5BCFC9}.orb i:nth-child(3){animation-delay:-3.5s}.orb i:nth-child(4){animation-delay:-5.25s;border-color:#5BCFC9}
-.orb b{width:34%;height:34%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#E9D5F8,#9160C4 60%,#5BCFC9);box-shadow:0 0 0 18px rgba(145,96,196,.12),0 30px 60px -20px rgba(94,47,133,.6);animation:breathe 7s ease-in-out infinite}
+.orb i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--purple);opacity:.0;animation:orbring 12s ease-out infinite}
+.orb i:nth-child(2){animation-delay:-3s;border-color:#5BCFC9}.orb i:nth-child(3){animation-delay:-6s}.orb i:nth-child(4){animation-delay:-9s;border-color:#5BCFC9}
+.orb b{width:34%;height:34%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#E9D5F8,#9160C4 60%,#5BCFC9);box-shadow:0 0 0 18px rgba(145,96,196,.12),0 30px 60px -20px rgba(94,47,133,.6);animation:breathe 11s ease-in-out infinite}
 @keyframes orbring{0%{transform:scale(.34);opacity:.8}100%{transform:scale(1);opacity:0}}
-.dot{position:absolute;border-radius:50%;animation:float 8s ease-in-out infinite}
+.dot{position:absolute;border-radius:50%;animation:float 13s ease-in-out infinite}
 .d1{width:22px;height:22px;background:#5BCFC9;top:12%;inset-inline-start:10%}.d2{width:14px;height:14px;background:#C79BE3;bottom:16%;inset-inline-end:8%;animation-delay:-3s}.d3{width:30px;height:30px;border:2px solid #9160C4;top:20%;inset-inline-end:14%;animation-delay:-5s}
 .feats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .feat{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(20px,calc(var(--vh)*0.034),32px);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}

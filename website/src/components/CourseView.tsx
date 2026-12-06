@@ -65,6 +65,10 @@ export default function CourseView({ course: c }: { course: Course }) {
   const hasBlocks = !!p.blocks && p.blocks.length > 0;
   // With an intro section, the 'course details' button sits right under it instead of in the hero
   const detailsUnderIntro = hasBlocks && !!p.intro;
+  // an empty string in the content hides the line; undefined falls back to the default text
+  const detailsLead = p.detailsLead ?? "פרטי הקורס המלאים יתעדכנו כאן. עד אז אפשר לפנות אלינו ולקבל את כל הפרטים.";
+  // pages with more content below the top screen get a gentle 'scroll' cue
+  const cueHref = p.intro ? "#course-intro" : hasBlocks ? "#course-info" : null;
 
   return (
     <main id="v-course">
@@ -139,10 +143,17 @@ export default function CourseView({ course: c }: { course: Course }) {
             )}
           </div>
         </div>
+        {cueHref && (
+          <a className="scrollcue" href={cueHref} aria-label="להמשך הדף">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </a>
+        )}
       </section>
 
       {p.intro && (p.intro.image?.image || p.intro.caption || p.intro.paragraphs?.length) && (
-        <section className="sec c-intro">
+        <section className="sec c-intro" id="course-intro">
           <div className="wrap">
             <figure className="ci-fig rv">
               {p.intro.image?.image && <Figure img={p.intro.image} className="ci-img" />}
@@ -231,9 +242,11 @@ export default function CourseView({ course: c }: { course: Course }) {
               <h2>
                 {p.detailsTitle || "מוכנה להתחיל?"} <span className="free">{p.detailsHighlight || "נשמח לראות אותך"}</span>
               </h2>
-              <p className="c-lead" style={{ marginTop: 14 }}>
-                {p.detailsLead || "פרטי הקורס המלאים יתעדכנו כאן. עד אז אפשר לפנות אלינו ולקבל את כל הפרטים."}
-              </p>
+              {detailsLead && (
+                <p className="c-lead" style={{ marginTop: 14 }}>
+                  {detailsLead}
+                </p>
+              )}
             </div>
             <div className="route rv" style={vars({ "--d": ".1s" })}>
               <div className="kv">
