@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Course } from "@/lib/types";
-import { Arrow, Breath, Rise } from "./icons";
+import { Arrow, Breath, Drift, Rise } from "./icons";
 
 export default function CourseCard({ course: c, index }: { course: Course; index: number }) {
   const delay = index ? ({ "--d": `${(index * 0.1).toFixed(1)}s` } as React.CSSProperties) : undefined;
@@ -9,7 +9,7 @@ export default function CourseCard({ course: c, index }: { course: Course; index
     return (
       <a className="card rv in" href={c.externalUrl} target="_blank" rel="noopener" style={delay}>
         <div className="art violet">
-          <Rise />
+          <Drift />
         </div>
         <div className="body">
           <span className="tag">{c.tag}</span>

@@ -553,3 +553,12 @@ body{min-height:100svh;display:flex;flex-direction:column}
 /* external-site card (the institute): the same rising-bars animation, in purple */
 .art.violet{background:linear-gradient(135deg,#F6EAF8,#D9C2F3)}
 .art.violet .rise i{background:linear-gradient(180deg,#9160C4,#DCC8F4)}
+
+/* soft drifting circles (institute card): slow, low-contrast, easy on the eye */
+.drift{position:relative;width:100%;height:100%}
+.drift i{position:absolute;border-radius:50%;animation:driftA 11s ease-in-out infinite alternate;will-change:transform}
+.drift i:nth-child(1){width:112px;height:112px;inset-inline-start:39%;top:14%;background:radial-gradient(circle at 35% 30%,#fff 0,rgba(255,255,255,0) 55%),rgba(145,96,196,.42)}
+.drift i:nth-child(2){width:78px;height:78px;inset-inline-start:52%;top:46%;background:rgba(91,207,201,.40);animation-duration:13s;animation-delay:-4s}
+.drift i:nth-child(3){width:54px;height:54px;inset-inline-start:31%;top:44%;background:rgba(199,155,227,.55);animation-duration:9s;animation-delay:-2s}
+.drift i:nth-child(4){width:34px;height:34px;inset-inline-start:58%;top:12%;background:rgba(94,47,133,.22);animation-duration:12s;animation-delay:-7s}
+@keyframes driftA{0%{transform:translate(0,0) scale(1)}100%{transform:translate(14px,-12px) scale(1.07)}}

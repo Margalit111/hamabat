@@ -97,3 +97,15 @@ export function HomeLogo({ className, label }: { className?: string; label: stri
     </svg>
   );
 }
+
+/** Calm decoration: a few soft translucent circles that drift very slowly. */
+export function Drift() {
+  return (
+    <div className="drift" aria-hidden="true">
+      <i />
+      <i />
+      <i />
+      <i />
+    </div>
+  );
+}
