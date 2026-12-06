@@ -6,6 +6,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/optimize-images.mjs --quiet && node scripts/validate-content.mjs",
     "build": "next build",
+    "postbuild": "node scripts/write-version.mjs",
     "start": "npx serve out",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",

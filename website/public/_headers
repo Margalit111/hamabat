@@ -5,6 +5,10 @@
 /assets/*
   Cache-Control: public, max-age=604800
 
+/version.json
+  Cache-Control: no-store
+  Access-Control-Allow-Origin: *
+
 /logo-mabat.svg
   Cache-Control: public, max-age=86400
 
