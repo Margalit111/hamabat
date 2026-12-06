@@ -1,15 +1,15 @@
 import Link from "next/link";
 import type { Course } from "@/lib/types";
-import { Arrow, Breath, InstituteLogo, Rise } from "./icons";
+import { Arrow, Breath, Rise } from "./icons";
 
 export default function CourseCard({ course: c, index }: { course: Course; index: number }) {
   const delay = index ? ({ "--d": `${(index * 0.1).toFixed(1)}s` } as React.CSSProperties) : undefined;
 
   if (c.externalUrl) {
     return (
-      <a className="card inst rv in" href={c.externalUrl} target="_blank" rel="noopener" style={delay}>
-        <div className="art">
-          <InstituteLogo label="לוגו מכון המבט – הסתכלות מעמיקה בבריאות טובה" />
+      <a className="card rv in" href={c.externalUrl} target="_blank" rel="noopener" style={delay}>
+        <div className="art violet">
+          <Rise />
         </div>
         <div className="body">
           <span className="tag">{c.tag}</span>
