@@ -236,7 +236,7 @@ export function initSparks(
       rc.restore();
       ctx!.drawImage(revC, bx, by, bw, bh, bx / dpr, by / dpr, bw / dpr, bh / dpr);
     }
-    ctx!.globalAlpha = Math.min(1, T / 0.15);
+    ctx!.globalAlpha = Math.min(1, T / 0.05);
     for (let i = 0; i < NB; i++) {
       ctx!.fillStyle = COL[i];
       ctx!.fill(dots[i]);
@@ -269,10 +269,8 @@ export function initSparks(
   }
 
   let timer = 0;
-  const fontsReady: Promise<unknown> = document.fonts?.ready ?? Promise.resolve();
-  Promise.race([fontsReady, new Promise((r) => setTimeout(r, 150))])
-    .then(() => requestAnimationFrame(init))
-    .catch(() => {});
+  // Start right away: the logo's box does not depend on the web fonts, so there is nothing to wait for.
+  init();
   timer = window.setTimeout(() => {
     if (!started && hero.offsetWidth) root.classList.add("nocvs");
   }, 3500);

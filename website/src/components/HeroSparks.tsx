@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { initSparks } from "@/lib/sparks";
 
 /**
@@ -42,7 +42,8 @@ export default function HeroSparks() {
     }
   }, []);
 
-  useEffect(() => {
+  // Layout effect: the intro starts as soon as the page is hydrated, before the first paint after it.
+  useLayoutEffect(() => {
     const cv = ref.current;
     const hero = cv?.closest<HTMLElement>(".hero");
     if (!cv || !hero) return;
