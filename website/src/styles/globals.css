@@ -425,8 +425,11 @@ html.hero-seen .mask>span,html.hero-seen .hero .fade{animation:none;transform:no
 #consult-a .head{margin-bottom:8px}
 #consult-a .eyebrow{margin-bottom:10px}
 #consult-a .head p{font-size:clamp(17px,calc(var(--vh)*0.022),20px);margin-top:4px}
-#consult-a .route{padding:clamp(14px,calc(var(--vh)*0.02),22px) clamp(18px,2.6vw,30px);gap:10px}
-#consult-a .exp{min-height:clamp(64px,calc(var(--vh)*0.085),80px);padding:8px 16px}
+#consult-a .route{padding:clamp(14px,calc(var(--vh)*0.026),28px) clamp(18px,3vw,38px);gap:clamp(10px,calc(var(--vh)*0.014),16px)}
+#consult-a .exp{min-height:clamp(64px,calc(var(--vh)*0.1),100px);padding:8px 18px}
+#consult-a .exp .mono{width:clamp(58px,calc(var(--vh)*0.064),68px);height:clamp(58px,calc(var(--vh)*0.064),68px);font-size:clamp(25px,calc(var(--vh)*0.03),30px)}
+#consult-a .exp h4{font-size:clamp(21px,calc(var(--vh)*0.0245),25px)}
+#consult-a .exp p{font-size:clamp(17px,calc(var(--vh)*0.02),19px)}
 .route-label{display:flex;align-items:center;gap:14px;margin:0 0 10px;font-family:'Rubik Variable','Rubik',sans-serif;font-weight:600;font-size:clamp(24px,3.8vh,34px);color:var(--purple-d);line-height:1.1}
 #consult-a .route-label{margin-top:14px}
 .route-label::before{content:"";width:46px;height:3px;border-radius:3px;background:var(--teal-d)}
