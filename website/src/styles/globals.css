@@ -546,3 +546,6 @@ body{min-height:100svh;display:flex;flex-direction:column}
 .cblock strong{font-weight:800}
 .cblock-wrap{display:grid;gap:16px}
 .cb-img{display:block;width:min(100%,560px);height:auto;margin-inline:auto;border-radius:18px;box-shadow:var(--shadow)}
+
+.ci-cta{display:flex;justify-content:center;padding-block:6px 4px}
+.ci-cta .btn{font-size:clamp(19px,2.4vw,23px);padding:.8em 2.2em}

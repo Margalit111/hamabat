@@ -63,6 +63,8 @@ export default function CourseView({ course: c }: { course: Course }) {
   const d = p.details ?? {};
   const hasAd = !!p.ad?.image;
   const hasBlocks = !!p.blocks && p.blocks.length > 0;
+  // With an intro section, the 'course details' button sits right under it instead of in the hero
+  const detailsUnderIntro = hasBlocks && !!p.intro;
 
   return (
     <main id="v-course">
@@ -104,9 +106,11 @@ export default function CourseView({ course: c }: { course: Course }) {
                 <div className="cta">
                   {hasBlocks ? (
                     <>
-                      <a className="btn teal" data-mag href="#course-info">
-                        לפרטי הקורס
-                      </a>
+                      {!detailsUnderIntro && (
+                        <a className="btn teal" data-mag href="#course-info">
+                          לפרטי הקורס
+                        </a>
+                      )}
                       <a className="btn" data-mag href="#course-details">
                         להרשמה
                       </a>
@@ -149,6 +153,13 @@ export default function CourseView({ course: c }: { course: Course }) {
                 {p.intro.paragraphs.map((x) => (
                   <p key={x}>{x}</p>
                 ))}
+              </div>
+            )}
+            {detailsUnderIntro && (
+              <div className="ci-cta rv">
+                <a className="btn teal" data-mag href="#course-info">
+                  לפרטי הקורס
+                </a>
               </div>
             )}
           </div>
