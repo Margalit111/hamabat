@@ -438,13 +438,13 @@ html.hero-seen .mask>span,html.hero-seen .hero .fade{animation:none;transform:no
 #v-consult #consult-b{min-height:calc(var(--vh) - var(--hh) - var(--fh));padding-top:40px;padding-bottom:clamp(16px,3vh,40px);scroll-snap-align:start}
 #consult-b>.wrap{display:flex;flex-direction:column;align-self:stretch}
 #consult-b .route{margin-bottom:auto}
-#consult-b .route{padding:clamp(26px,4.2vh,52px) clamp(24px,4vw,56px);gap:clamp(22px,4vh,44px);border-radius:36px}
-#consult-b .route-top h3{font-size:clamp(28px,4.6vh,42px)}
-#consult-b .route-top p{font-size:clamp(19px,2.6vh,22px);max-width:52em;margin-top:10px}
-#consult-b .ticket{padding:clamp(20px,3.4vh,34px) clamp(22px,3vw,38px);border-radius:26px}
+#consult-b .route{padding:clamp(14px,calc(var(--vh)*0.026),28px) clamp(18px,3vw,38px);gap:clamp(10px,calc(var(--vh)*0.014),16px);border-radius:30px}
+#consult-b .route-top h3{font-size:clamp(24px,calc(var(--vh)*0.036),32px)}
+#consult-b .ticket{padding:clamp(14px,2.4vh,22px) clamp(18px,2.4vw,30px);border-radius:22px}
 #consult-b .t-head{padding-bottom:clamp(12px,2vh,20px)}
 #consult-b .t-cells{padding-top:clamp(16px,3vh,28px)}
-#consult-b .t-cells b{font-size:clamp(22px,3.2vh,28px)}
+#consult-b .t-cells b{font-size:clamp(22px,3vh,27px)}
+@media(min-width:1001px){#consult-b .t-cells{grid-template-columns:1.5fr .6fr 1.2fr 1.4fr}#consult-b .route{padding-block:calc(clamp(14px,calc(var(--vh)*0.026),28px) + 20px)}}
 #consult-b .t-cells small{font-size:17px}
 #consult-b .live{font-size:19px}
 
