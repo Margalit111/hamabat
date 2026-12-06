@@ -72,7 +72,7 @@ export default function CourseView({ course: c }: { course: Course }) {
 
   return (
     <main id="v-course">
-      <section className="c-hero">
+      <section className={`c-hero${cueHref ? " peek" : ""}`}>
         <div className="bgfx">
           <div className="blob a" />
           <div className="blob b" />

@@ -562,3 +562,8 @@ body{min-height:100svh;display:flex;flex-direction:column}
 .drift i:nth-child(3){width:54px;height:54px;inset-inline-start:31%;top:44%;background:rgba(199,155,227,.55);animation-duration:9s;animation-delay:-2s}
 .drift i:nth-child(4){width:34px;height:34px;inset-inline-start:58%;top:12%;background:rgba(94,47,133,.22);animation-duration:12s;animation-delay:-7s}
 @keyframes driftA{0%{transform:translate(0,0) scale(1)}100%{transform:translate(14px,-12px) scale(1.07)}}
+
+/* "peek": the first screen is a little shorter, so the top edge of the next block shows at the bottom (a natural hint to scroll) */
+.c-hero.peek .page{min-height:calc(var(--vh) - var(--hh) - clamp(70px,11vh,110px))}
+.c-hero.peek+.c-intro{padding-top:18px}
+.c-hero.peek+.c-intro .ci-img{box-shadow:0 -10px 30px -18px rgba(94,47,133,.4),var(--shadow)}
