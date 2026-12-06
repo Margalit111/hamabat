@@ -13,7 +13,7 @@ export default function CourseGroupPage({
   lead,
 }: {
   group: CourseGroup;
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   highlight: string;
   lead?: string;
@@ -28,7 +28,7 @@ export default function CourseGroupPage({
               <Arrow /> לדף הבית
             </Link>
             <div className="head rv in">
-              <div className="eyebrow">{eyebrow}</div>
+              {eyebrow ? <div className="eyebrow">{eyebrow}</div> : null}
               <h1>
                 {title} <span className="hl">{highlight}</span>
               </h1>

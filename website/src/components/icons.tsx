@@ -92,7 +92,7 @@ export function InstituteLogo({ className, label }: { className?: string; label:
 /** The home-page logo (wordmark + tagline) as a single-colour mark: colour it with CSS `color`. */
 export function HomeLogo({ className, label }: { className?: string; label: string }) {
   return (
-    <svg className={className} viewBox="48 38 632 281" role="img" aria-label={label}>
+    <svg className={className} viewBox="0 0 632 281" role="img" aria-label={label}>
       <use href="/logo-home.svg#home-logo" width="632" height="281" />
     </svg>
   );

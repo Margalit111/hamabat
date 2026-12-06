@@ -11,7 +11,6 @@ export default function Page() {
   return (
     <CourseGroupPage
       group="workshops"
-      eyebrow="סדנאות שיקום"
       title="סדנאות לשיקום גופני"
       highlight="לפני ואחרי לידה"
     />

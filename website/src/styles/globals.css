@@ -516,3 +516,11 @@ footer .fbrand{height:34px;width:auto;display:block}
   footer a.inst{font-size:14px;padding:2px 12px 2px 8px}
   footer .flogo{width:46px}
 }
+
+/* course / workshop cards on the two listing pages: slightly larger titles */
+#v-workshops .card h2,#v-professionals .card h2{font-size:clamp(26px,calc(var(--vh)*0.04),34px);line-height:1.2}
+@media(max-width:700px){#v-workshops .card h2,#v-professionals .card h2{font-size:29px}}
+
+/* footer brand row: logo and tagline centred on the same line */
+.f-brand{display:flex;align-items:center}
+footer .fbrand{height:30px}
