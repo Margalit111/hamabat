@@ -79,7 +79,7 @@ export default function CourseView({ course: c }: { course: Course }) {
                       <b>{p.brand.name}</b>
                     </div>
                   ))}
-                <div className="eyebrow">{p.eyebrow}</div>
+                {p.eyebrow ? <div className="eyebrow">{p.eyebrow}</div> : null}
                 <h1 className="c-title">{p.heroTitle || c.title}</h1>
               </div>
               <div className="c-rest">
