@@ -45,8 +45,8 @@
       "group": "professionals",
       "status": "open",
       "tag": "אתר מכון המבט",
-      "title": "לימוד וטיפול רגשי בשיטת שלושת הממדים",
-      "summary": "לימוד וטיפול רגשי במכון המבט, באתר ייעודי עם כל הפרטים.",
+      "title": "לימוד תרפיית שלושת המימדים",
+      "summary": "לימוד תרפיית שלושת המימדים במכון המבט, באתר ייעודי עם כל הפרטים.",
       "art": "institute",
       "externalUrl": "https://machon-hamabat.org.il/"
     },
@@ -70,8 +70,6 @@
           "duration": "",
           "price": ""
         },
-        "detailsTitle": "לפרטים",
-        "detailsHighlight": "ולהרשמה",
         "detailsLead": "",
         "blocks": [
           {
