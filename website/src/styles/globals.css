@@ -567,3 +567,13 @@ body{min-height:100svh;display:flex;flex-direction:column}
 .c-hero.peek .page{min-height:calc(var(--vh) - var(--hh) - clamp(70px,11vh,110px))}
 .c-hero.peek+.c-intro{padding-top:18px}
 .c-hero.peek+.c-intro .ci-img{box-shadow:0 -10px 30px -18px rgba(94,47,133,.4),var(--shadow)}
+
+/* graduate recommendation (quote card) */
+.c-testi{padding-block:8px 28px}.c-testi .wrap{max-width:960px}
+.testi{position:relative;margin:0;padding:clamp(26px,4.5vw,48px) clamp(22px,4.5vw,52px);border-radius:32px;background:linear-gradient(135deg,#fff,#F6EAF8 60%,#E3F6F5);border:1.5px solid var(--lilac);box-shadow:var(--shadow);overflow:hidden}
+.testi-mark{position:absolute;inset-inline-end:clamp(14px,3vw,34px);top:-8px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(110px,16vw,170px);line-height:1;color:var(--lilac);opacity:.45;pointer-events:none}
+.testi-title{position:relative;font-family:'Rubik Variable','Rubik',sans-serif;font-weight:700;font-size:clamp(20px,2.3vw,24px);color:var(--teal-d);margin-bottom:12px}
+.testi blockquote{position:relative;margin:0;display:grid;gap:14px}
+.testi blockquote p{margin:0;font-size:clamp(19px,2.2vw,22px);line-height:1.85;font-weight:500;color:var(--ink)}
+.testi-author{position:relative;margin-top:18px;font-family:'Rubik Variable','Rubik',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,24px);color:var(--purple-d)}
+.testi-author::before{content:"";display:inline-block;width:34px;height:3px;border-radius:3px;background:var(--teal-d);vertical-align:middle;margin-inline-end:12px}

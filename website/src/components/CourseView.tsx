@@ -208,6 +208,23 @@ export default function CourseView({ course: c }: { course: Course }) {
         </section>
       )}
 
+      {p.testimonial && p.testimonial.paragraphs.length > 0 && (
+        <section className="sec c-testi" id="course-testimonial">
+          <div className="wrap">
+            <figure className="testi rv">
+              <span className="testi-mark" aria-hidden="true">“</span>
+              {p.testimonial.title && <figcaption className="testi-title">{p.testimonial.title}</figcaption>}
+              <blockquote>
+                {p.testimonial.paragraphs.map((x) => (
+                  <p key={x}>{x}</p>
+                ))}
+              </blockquote>
+              {p.testimonial.author && <figcaption className="testi-author">{p.testimonial.author}</figcaption>}
+            </figure>
+          </div>
+        </section>
+      )}
+
       {p.features && p.features.length > 0 && (
         <section className="sec">
           <div className="page">

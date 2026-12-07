@@ -55,10 +55,18 @@ export interface CourseIntro {
   paragraphs?: string[];
 }
 
+/** A graduate's recommendation shown as a quote card on a course page. */
+export interface CourseTestimonial {
+  title?: string;
+  paragraphs: string[];
+  author?: string;
+}
+
 export interface CoursePage {
   /** Content cards shown right under the top of the page. */
   blocks?: CourseBlock[];
   intro?: CourseIntro;
+  testimonial?: CourseTestimonial;
   eyebrow?: string;
   heroTitle?: string;
   lead?: string;
