@@ -4,7 +4,7 @@ import { getContact } from "@/lib/content";
 import { mailHref, telHref, waHref } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "יצירת קשר עם מרכז המבט",
+  title: "יצירת קשר",
   description:
     "צוות המבט כאן בשבילך: דוא\"ל, וואטסאפ וטלפון. ניתן לשלוח שאלות ולקבל מענה בכל הפלטפורמות.",
   alternates: { canonical: "/contact/" },
