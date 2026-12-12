@@ -6,7 +6,7 @@ export const SITE_DESCRIPTION =
 export const INSTITUTE_URL = "https://machon-hamabat.org.il/";
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.co.il"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://hamabat-center.com"
 ).replace(/\/$/, "");
 
 export const NAV = [
