@@ -24,7 +24,7 @@ export default function Hero() {
           <div className="stage">
             <div className="txt">
               <div className="wordwrap">
-                <h1 aria-label="מבט">
+                <h1 aria-label="המבט">
                   {/* fallback letters, used only if the canvas animation is unavailable */}
                   {LETTERS.map(([ch, p], k) => (
                     <span

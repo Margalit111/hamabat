@@ -3,7 +3,7 @@ import CourseGroupPage from "@/components/CourseGroupPage";
 
 export const metadata: Metadata = {
   title: "קורסים וסדנאות לפני ואחרי לידה",
-  description: "סדנאות וקורסים לשיקום גופני לנשים לפני ואחרי לידה, עם ליווי צוות המומחיות של מבט.",
+  description: "סדנאות וקורסים לשיקום גופני לנשים לפני ואחרי לידה, עם ליווי צוות המומחיות של המבט.",
   alternates: { canonical: "/workshops/" },
 };
 
