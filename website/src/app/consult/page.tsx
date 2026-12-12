@@ -5,7 +5,7 @@ import { formatDateHe } from "@/lib/dates";
 import { mailHref } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "ייעוץ ללא עלות עם צוות המומחיות",
+  title: "ייעוץ ללא עלות עם צוות המומחיות לפני ואחרי לידה",
   description:
     "ייעוץ מקצועי ללא עלות מצוות המומחיות של המבט: ייעוץ דיגיטלי במייל, ומפגשי ייעוץ פרונטליים לחברות בקורסים.",
   alternates: { canonical: "/consult/" },
