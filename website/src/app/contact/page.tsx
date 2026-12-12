@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BreadcrumbLd from "@/components/BreadcrumbLd";
 import CopyButton from "@/components/CopyButton";
 import { getContact } from "@/lib/content";
 import { mailHref, telHref, waHref } from "@/lib/format";
@@ -24,6 +25,7 @@ export default function ContactPage() {
 
   return (
     <main id="v-contact">
+      <BreadcrumbLd name="יצירת קשר" path="/contact/" />
       <section className="sec" id="contact-sec">
         <div className="page contact-page">
           <div className="wrap">

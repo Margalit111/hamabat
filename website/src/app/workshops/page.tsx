@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BreadcrumbLd from "@/components/BreadcrumbLd";
 import CourseGroupPage from "@/components/CourseGroupPage";
 
 export const metadata: Metadata = {
@@ -9,10 +10,13 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
+    <>
+    <BreadcrumbLd name="קורסים וסדנאות לפני ואחרי לידה" path="/workshops/" />
     <CourseGroupPage
       group="workshops"
       title="סדנאות לשיקום גופני"
       highlight="לפני ואחרי לידה"
     />
+    </>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BreadcrumbLd from "@/components/BreadcrumbLd";
 import CopyButton from "@/components/CopyButton";
 import { getContact, getExperts, getMeeting } from "@/lib/content";
 import { formatDateHe } from "@/lib/dates";
@@ -27,6 +28,7 @@ export default function ConsultPage() {
 
   return (
     <main id="v-consult">
+      <BreadcrumbLd name="ייעוץ ללא עלות" path="/consult/" />
       <section className="sec band" id="consult-band" style={{ "--prev": "var(--bg)" } as React.CSSProperties}>
         <div className="blob" style={{ background: "#E2C9F5", width: 440, height: 440, inset: "auto auto -140px -90px" }} />
         <div className="blob" style={{ background: "#B7EBEA", width: 400, height: 400, inset: "-110px -90px auto auto", animationDelay: "-8s" }} />

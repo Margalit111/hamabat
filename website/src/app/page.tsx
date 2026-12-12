@@ -44,6 +44,16 @@ export default function HomePage() {
           },
         }}
       />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: SITE_NAME,
+          alternateName: SITE_FULL_NAME,
+          url: SITE_URL,
+          inLanguage: "he",
+        }}
+      />
       <Hero />
       <section className="sec" id="home-options">
         <div className="page">
