@@ -68,7 +68,7 @@ npm run og           # יצירה מחדש של תמונת השיתוף public/o
 | Project name | `hamabat` (חייב להתאים לשם ב־`wrangler.jsonc`) |
 | Build command | `cd website && npm ci && npm run build` |
 | Deploy command | `npx wrangler deploy` |
-| Build variable | `NEXT_PUBLIC_SITE_URL` = הכתובת הסופית, למשל `https://www.example.co.il` (קובע canonical, sitemap ו־Open Graph) |
+| Build variable | `NEXT_PUBLIC_SITE_URL` = הכתובת הסופית, למשל `https://hamabat-center.com` (קובע canonical, sitemap ו־Open Graph) |
 
 * `wrangler.jsonc` בשורש הריפו מצביע על `website/out`; `website/public/_headers` קובע מטמון וכותרות אבטחה.
 * אחרי שינוי משתנה ב־Cloudflare צריך ללחוץ **Retry build** (Deployments).

@@ -4,7 +4,7 @@ import Hero from "@/components/Hero";
 import JsonLd from "@/components/JsonLd";
 import { Arrow, OptionIcon } from "@/components/icons";
 import { getContact } from "@/lib/content";
-import { SITE_DESCRIPTION, SITE_FULL_NAME, SITE_URL } from "@/lib/site";
+import { INSTITUTE_URL, SITE_DESCRIPTION, SITE_FULL_NAME, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: SITE_FULL_NAME },
@@ -28,7 +28,10 @@ export default function HomePage() {
           "@context": "https://schema.org",
           "@type": "Organization",
           name: SITE_FULL_NAME,
+          alternateName: SITE_NAME,
           url: SITE_URL,
+          logo: `${SITE_URL}/og-home.jpg`,
+          sameAs: [INSTITUTE_URL],
           description: SITE_DESCRIPTION,
           email: contact.email,
           telephone: contact.phone,
