@@ -478,6 +478,7 @@ footer .wrap{gap:8px 28px;align-items:center;justify-content:space-between}
 .flinks a:hover{color:var(--purple-d);text-decoration:underline}
 footer a.inst{display:inline-flex;align-items:center;gap:10px;padding:3px 14px 3px 10px;border-radius:99px;background:rgba(255,255,255,.75);border:1px solid var(--line);font-size:15px;font-weight:600;color:var(--purple-d);transition:background .3s}
 footer a.inst:hover{background:#fff}
+footer a.inst{padding:8px 18px;gap:8px}
 footer .flogo{width:58px;height:auto}
 @media(min-width:1000px){footer .wrap{flex-wrap:nowrap}.f-brand{flex-wrap:nowrap;white-space:nowrap}}
 @media(max-width:700px){footer{padding-block:10px 12px}footer .wrap{gap:4px;padding-left:max(92px,env(safe-area-inset-left,0px))}.f-brand span{display:none}.f-side{gap:6px 18px}}
@@ -518,7 +519,7 @@ footer .fbrand{height:34px;width:auto;display:block}
   footer .fbrand{height:30px}
   .f-side{flex-direction:column;align-items:center;gap:6px}
   .flinks{justify-content:center;font-size:14px}
-  footer a.inst{font-size:14px;padding:2px 12px 2px 8px}
+  footer a.inst{font-size:14px;padding:7px 14px}
   footer .flogo{width:46px}
 }
 
