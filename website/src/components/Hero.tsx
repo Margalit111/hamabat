@@ -2,7 +2,7 @@ import { HERO_LOGO_A, HERO_LOGO_B } from "@/lib/logo-paths";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import HeroSparks from "./HeroSparks";
 
-const SUB = ["המרכז", "לבריאות", "גוף", "נפש", "לאם", "ולתינוק"];
+const SUB = ["המרכז", "לבריאות", "גוף", "ונפש", "לאם", "ולתינוק"];
 const LETTERS: [string, string][] = [
   ["מ", "100%"],
   ["ב", "50%"],
@@ -24,7 +24,7 @@ export default function Hero() {
           <div className="stage">
             <div className="txt">
               <div className="wordwrap">
-                <h1 aria-label="המבט">
+                <h1 aria-label="מכון המבט">
                   {/* fallback letters, used only if the canvas animation is unavailable */}
                   {LETTERS.map(([ch, p], k) => (
                     <span
@@ -40,7 +40,7 @@ export default function Hero() {
                     className="hlogo"
                     viewBox="48 38 632 281"
                     role="img"
-                    aria-label="המבט – הסתכלות מעמיקה בבריאות טובה"
+                    aria-label="מכון המבט – הסתכלות מעמיקה בבריאות טובה"
                   >
                     <defs>
                       <linearGradient id="hlg" gradientUnits="userSpaceOnUse" x1="48" y1="38" x2="680" y2="319">

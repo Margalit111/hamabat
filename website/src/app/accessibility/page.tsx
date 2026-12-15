@@ -6,7 +6,7 @@ import { mailHref, telHref, waHref } from "@/lib/format";
 export const metadata: Metadata = {
   title: "הצהרת נגישות".trim(),
   description:
-    "הצהרת הנגישות של אתר המבט: התאמות הנגישות שבוצעו באתר, מגבלות ידועות, ופרטי פנייה לרכז הנגישות.",
+    "הצהרת הנגישות של אתר מכון המבט: התאמות הנגישות שבוצעו באתר, מגבלות ידועות, ופרטי פנייה לרכז הנגישות.",
   alternates: { canonical: "/accessibility/" },
 };
 

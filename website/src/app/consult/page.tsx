@@ -8,7 +8,7 @@ import { mailHref } from "@/lib/format";
 export const metadata: Metadata = {
   title: "ייעוץ ללא עלות עם צוות המומחיות לפני ואחרי לידה",
   description:
-    "ייעוץ מקצועי ללא עלות מצוות המומחיות של המבט: ייעוץ דיגיטלי במייל, ומפגשי ייעוץ פרונטליים לחברות בקורסים.",
+    "ייעוץ מקצועי ללא עלות מצוות המומחיות של מכון המבט: ייעוץ דיגיטלי במייל, ומפגשי ייעוץ פרונטליים לחברות בקורסים.",
   alternates: { canonical: "/consult/" },
 };
 
@@ -56,7 +56,7 @@ export default function ConsultPage() {
                   <p>שלחי את שאלתך במייל וקבלי מענה מהיר ומקצועי מצוות המומחיות שלנו.</p>
                 </div>
                 <div className="route-acts">
-                  <a className="btn" data-mag href={mailHref(contact.email, "שאלה לצוות המומחיות של המבט")}>
+                  <a className="btn" data-mag href={mailHref(contact.email, "שאלה לצוות המומחיות של מכון המבט")}>
                     שליחת שאלה במייל
                   </a>
                   <CopyButton text={contact.email}>העתקת הכתובת</CopyButton>

@@ -6,7 +6,7 @@ import { mailHref, telHref, waHref } from "@/lib/format";
 export const metadata: Metadata = {
   title: "מדיניות פרטיות".trim(),
   description:
-    "מדיניות הפרטיות של אתר המבט: איזה מידע נאסף באתר, שימוש בו, והזכויות שלך.",
+    "מדיניות הפרטיות של אתר מכון המבט: איזה מידע נאסף באתר, שימוש בו, והזכויות שלך.",
   alternates: { canonical: "/privacy/" },
 };
 
