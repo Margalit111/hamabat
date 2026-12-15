@@ -2,7 +2,7 @@ import { HERO_LOGO_A, HERO_LOGO_B } from "@/lib/logo-paths";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import HeroSparks from "./HeroSparks";
 
-const SUB = ["המרכז", "לבריאות", "גוף", "ונפש", "לאם", "ולתינוק"];
+const SUB = ["הכנה", "ללידה,", "הכשרת", "מדריכות", "וליווי", "חם", "לאימהות", "בכל", "שלב"];
 const LETTERS: [string, string][] = [
   ["מ", "100%"],
   ["ב", "50%"],

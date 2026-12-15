@@ -1,6 +1,6 @@
 export const SITE_NAME = "מכון המבט";
-export const SITE_FULL_NAME = "מכון המבט – המרכז לבריאות גוף ונפש לאם ולתינוק";
-export const SITE_TAGLINE = "המרכז לבריאות גוף ונפש לאם ולתינוק | לפני ואחרי לידה";
+export const SITE_FULL_NAME = "מכון המבט – הכנה ללידה, הכשרת מדריכות וליווי חם לאימהות בכל שלב";
+export const SITE_TAGLINE = "הכנה ללידה, הכשרת מדריכות וליווי חם לאימהות בכל שלב";
 export const SITE_DESCRIPTION =
   "מכון המבט – בית חם לנשות מקצוע ולאימהות: הכשרות מקצועיות, ליווי ותמיכה בדרך ללידה ובתקופה המיוחדת שאחריה.";
 export const INSTITUTE_URL = "https://machon-hamabat.org.il/";
