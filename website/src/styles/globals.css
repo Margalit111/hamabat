@@ -323,7 +323,7 @@ nav a{font-size:18px;padding:8px 15px;font-weight:500;color:var(--ink)}
 @media(max-width:560px){.wordwrap{font-size:clamp(96px,min(40vw,calc(var(--vh)*0.21)),190px)}}
 /* hero: lift the whole block a little, and keep the bold line more prominent than the lead */
 .hero .page{padding-block:clamp(10px,calc(var(--vh)*0.01),20px) clamp(44px,calc(var(--vh)*0.14),130px)}
-@media(max-width:560px){.hero .sub{font-size:clamp(25px,6.6vw,30px);line-height:1.25;margin-top:4px;max-width:94vw}.hero .lead{font-size:clamp(16px,4.3vw,18px);line-height:1.5;max-width:90vw}}
+@media(max-width:560px){.hero .sub{font-size:clamp(20px,calc(min(84vw,460px)*0.06),26px);line-height:1.25;margin-top:4px;max-width:94vw}.hero .lead{font-size:clamp(15px,3.9vw,17px);line-height:1.5;max-width:90vw}}
 /* consult: the two routes sit close together */
 #consult-a{padding-top:calc(var(--wv) - 14px);padding-bottom:16px}
 #consult-b{min-height:0;padding-block:12px 40px}
