@@ -31,7 +31,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       url,
       locale: "he_IL",
-      ...(image ? { images: [{ url: `/${image}`, width: course.page.ad?.width, height: course.page.ad?.height }] } : {}),
+      images: image
+        ? [{ url: `/${image}`, width: course.page.ad?.width, height: course.page.ad?.height }]
+        : [{ url: "/og-home.jpg", width: 1200, height: 630, alt: SITE_FULL_NAME }],
     },
   };
 }
