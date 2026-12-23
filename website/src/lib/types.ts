@@ -52,7 +52,17 @@ export interface ImageRef {
 export interface CourseIntro {
   image?: ImageRef;
   caption?: string;
+  /** More people shown under the main photo. Without an image the caption is shown in bold. */
+  people?: CoursePerson[];
   paragraphs?: string[];
+}
+
+/** A team member / guest lecturer under the course intro photo. */
+export interface CoursePerson {
+  image?: ImageRef;
+  caption: string;
+  /** Show the caption in bold (used when there is no photo). */
+  strong?: boolean;
 }
 
 /** A graduate's recommendation shown as a quote card on a course page. */

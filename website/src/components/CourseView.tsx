@@ -152,13 +152,19 @@ export default function CourseView({ course: c }: { course: Course }) {
         )}
       </section>
 
-      {p.intro && (p.intro.image?.image || p.intro.caption || p.intro.paragraphs?.length) && (
+      {p.intro && (p.intro.image?.image || p.intro.caption || p.intro.people?.length || p.intro.paragraphs?.length) && (
         <section className="sec c-intro" id="course-intro">
           <div className="wrap">
             <figure className="ci-fig rv">
               {p.intro.image?.image && <Figure img={p.intro.image} className="ci-img" />}
               {p.intro.caption && <figcaption>{p.intro.caption}</figcaption>}
             </figure>
+            {p.intro.people?.map((m) => (
+              <figure key={m.caption} className={`ci-fig ci-person rv${m.image?.image ? "" : " nophoto"}`}>
+                {m.image?.image && <Figure img={m.image} className="ci-img" />}
+                <figcaption className={m.strong || !m.image?.image ? "strong" : undefined}>{m.caption}</figcaption>
+              </figure>
+            ))}
             {p.intro.paragraphs && p.intro.paragraphs.length > 0 && (
               <div className="ci-text rv">
                 {p.intro.paragraphs.map((x) => (
