@@ -584,3 +584,5 @@ body{min-height:100svh;display:flex;flex-direction:column}
 .testi blockquote p{margin:0;font-size:clamp(19px,2.2vw,22px);line-height:1.85;font-weight:500;color:var(--ink)}
 .testi-author{position:relative;margin-top:18px;font-family:'Rubik Variable','Rubik',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,24px);color:var(--purple-d)}
 .testi-author::before{content:"";display:inline-block;width:34px;height:3px;border-radius:3px;background:var(--teal-d);vertical-align:middle;margin-inline-end:12px}
+
+.route .reg-note{margin:0;font-size:clamp(20px,2.3vw,24px);font-weight:600;line-height:1.5;color:var(--purple-d);text-align:center}

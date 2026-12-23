@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { getContact } from "@/lib/content";
-import { formatDateHe } from "@/lib/dates";
 import { telHref, waHref } from "@/lib/format";
 import { LOGO_WIDTHS, POSTER_WIDTHS, webpSet } from "@/lib/images";
 import type { Course, ImageRef } from "@/lib/types";
@@ -11,7 +10,6 @@ const GROUP_BACK = {
   workshops: { href: "/workshops/", label: "חזרה לסדנאות" },
 } as const;
 
-const SOON = "יעודכן בקרוב";
 
 /** **text** inside a content string is shown in bold. */
 function Rich({ text }: { text: string }) {
@@ -60,7 +58,6 @@ export default function CourseView({ course: c }: { course: Course }) {
   const p = c.page!;
   const ct = getContact();
   const back = GROUP_BACK[c.group];
-  const d = p.details ?? {};
   const hasAd = !!p.ad?.image;
   const hasBlocks = !!p.blocks && p.blocks.length > 0;
   // With an intro section, the 'course details' button sits right under it instead of in the hero
@@ -272,12 +269,7 @@ export default function CourseView({ course: c }: { course: Course }) {
               )}
             </div>
             <div className="route rv" style={vars({ "--d": ".1s" })}>
-              <div className="kv">
-                <div><small>מועד פתיחה</small><b>{d.start || (c.startDate ? formatDateHe(c.startDate) : SOON)}</b></div>
-                <div><small>מקום</small><b>{d.place || SOON}</b></div>
-                <div><small>משך הקורס</small><b>{d.duration || SOON}</b></div>
-                <div><small>עלות</small><b>{d.price || SOON}</b></div>
-              </div>
+              <p className="reg-note">לפרטים נוספים על המחזור הקרוב ולהרשמה – נשמח לשוחח איתך</p>
               <div className="acts">
                 <a className="btn" href={waHref(ct.whatsapp)} target="_blank" rel="noopener">
                   וואטסאפ {ct.whatsapp}
