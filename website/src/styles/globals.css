@@ -29,7 +29,7 @@ bdi.n{direction:ltr;unicode-bidi:isolate;display:inline-block}
 svg{display:block}
 
 /* header */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,252,254,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#FFFCFE;border-bottom:1px solid var(--line)}
 .top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;min-height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;justify-self:start}
 .brand svg{width:34px;height:34px}
