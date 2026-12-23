@@ -586,3 +586,4 @@ body{min-height:100svh;display:flex;flex-direction:column}
 .testi-author::before{content:"";display:inline-block;width:34px;height:3px;border-radius:3px;background:var(--teal-d);vertical-align:middle;margin-inline-end:12px}
 
 .route .reg-note{margin:0;font-size:clamp(20px,2.3vw,24px);font-weight:600;line-height:1.5;color:var(--purple-d);text-align:center}
+@media(min-width:1001px){#course-details .page{min-height:min(calc(var(--vh) - var(--hh)),560px)}#course-details .route{padding:clamp(30px,5vh,48px) clamp(28px,3.4vw,52px);gap:clamp(22px,3.4vh,32px)}#course-details .route .reg-note{font-size:clamp(24px,2.1vw,30px)}#course-details .route .acts{justify-content:center;gap:14px;margin-top:0}#course-details .route .acts .btn{font-size:20px;padding:16px 30px}}
